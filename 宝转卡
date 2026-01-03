@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>转账到银行卡</title>
+</head>
+<body>
+    <button style="padding: 15px 30px; font-size: 16px; background: #1677ff; color: #fff; border: none; border-radius: 5px; cursor: pointer;" 
+    onclick="window.location.href='alipays://platformapi/startapp?appId=09999988&actionType=toCard&sourceId=bill&cardNo=6221504030001707110&bankAccount=陆泽春&bankMark=PSBC&bankName=中国邮政储蓄银行屏南县双溪营业所'">
+        点击跳转支付宝转账
+    </button>
+</body>
+</html>
